@@ -1,0 +1,14 @@
+# Obsidian
+.obsidian/
+.trash/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
+.env.*
+
+# Private notes
+Private/
